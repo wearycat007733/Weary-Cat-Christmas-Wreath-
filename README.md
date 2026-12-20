@@ -114,7 +114,7 @@
       { id:"o12", name:"聖誕白貓", candidates:["IMG_4342.PNG","IMG_4342.png"], baseScale:.34 },
       { id:"o13", name:"聖誕黑貓", candidates:["IMG_4343.PNG","IMG_4343.png"], baseScale:.34 },
       { id:"o14", name:"聖誕小狗", candidates:["IMG_4344.PNG","IMG_4344.png"], baseScale:.34 },
-      { id:"o15", name:"草寫字", candidates:["merry_christmas.png","merry_christmas.PNG","IMG_4327.PNG"], baseScale:.56, darkPreview:true }
+      { id:"o15", name:"草寫字", candidates:["merry_christmas.png","merry_christmas.PNG","IMG_4354.PNG"], baseScale:.56, darkPreview:true }
     ];
     const CANVAS_W = 1200, CANVAS_H = 1800;
     const canvas = document.getElementById("wreathCanvas"), ctx = canvas.getContext("2d");
